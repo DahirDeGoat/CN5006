@@ -1,0 +1,17 @@
+{
+  "name": "week4",
+  "version": "1.0.0",
+  "description": "Complete Lab task work for CN5006",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.2"
+  }
+}
